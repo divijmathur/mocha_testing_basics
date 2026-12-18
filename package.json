@@ -1,16 +1,20 @@
- {
+{
   "name": "mochatest",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "mocha || true"
+    "test": "mocha"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "chai": "^4.2.0",
-    "mocha": "^7.0.0"
+    "chai": "^4.5.0",
+    "mocha": "^12.0.3"
+  },
+  "overrides": {
+    "glob": "^15.0.8",
+    "minimatch": "^11.0.18"
   }
 }
